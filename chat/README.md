@@ -37,8 +37,8 @@ Make sure you have installed:
 ### 2️⃣ Clone the Project
 
 bash
-- git clone https://github.com/<yourusername>/micromeet-ai-chat.git
-- cd micromeet-ai-chat
+- git clone https://github.com/ihsandwn/micromeet-5stones.git
+- cd micromeet-5stones/chat
 
 ---
 
@@ -145,7 +145,7 @@ Tailwind not styling	Ensure @tailwind base; @tailwind components; @tailwind util
 Port 3001 in use	Edit server.js and change app.listen(3001) to another port, e.g. 3005
 
 ### 📁 Project Structure
-micromeet-5stones/chatbot
+micromeet-5stones/chat
 ├── src/
 │   ├── assets/
 │   ├── components/

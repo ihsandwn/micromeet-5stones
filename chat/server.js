@@ -9,6 +9,10 @@ const app = express()
 app.use(cors())
 app.use(bodyParser.json())
 
+app.get("/", (req, res) => {
+  res.send("API is running on Vercel 🚀");
+});
+
 app.post('/api/generate-medical-record', async (req, res) => {
   try {
     const { messages } = req.body
