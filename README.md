@@ -26,7 +26,7 @@ Before you begin, ensure you have:
 ```bash
 # If using Git
 git clone <your-repo-url>
-cd medical-consultation-chat
+cd micromeet-5stones
 
 # Or extract the ZIP file and navigate to the folder
 ```
@@ -236,7 +236,7 @@ npm run build
 ## 📁 Project Structure
 
 ```
-medical-consultation-chat/
+micromeet-5stones/
 ├── app/
 │   ├── api/
 │   │   └── generate-record/
